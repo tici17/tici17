@@ -1,16 +1,15 @@
- Hi there 👋
+### Ola sou Ticiane, tenho 17 anos, gosto muito do Homen aranha,
+![HOMEM-ARANHA](https://www.cenariomt.com.br/wp-content/uploads/2021/08/homem-aranha.jpg)
+# Habilidades e tecnoligias
+### 1.HTML 
+### 2.Canva
+### 3.CSS
+### 4.JavaScript
+### 5. Power Point 
 
-<!--##
-**tici17/tici17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![clique aqui para acessar meu Instagram ]( https.instragram.com/it_tici)
 
-Here are some ideas to get you started:
+# Toque especial 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![]( https://www.rbsdirect.com.br/imagesrc/24197580.jpg?w=1200&h=630&a=c&version=1575255600)
+
